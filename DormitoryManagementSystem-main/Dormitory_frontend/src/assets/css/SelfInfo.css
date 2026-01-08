@@ -1,0 +1,59 @@
+.editImg {
+    width: 98px;
+    height: 98px;
+    border-radius: 49px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-size: 14px;
+    line-height: 99px;
+    color: #ffffff;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    display: none;
+}
+
+.AvatarDiv {
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+    display: flex;
+    margin: 0 auto;
+    position: relative;
+}
+
+.AvatarDiv:hover .editImg {
+    display: flex;
+    cursor: pointer;
+}
+
+.upload-demo {
+    display: grid;
+    width: 100px;
+    height: 100px;
+    margin: 20px auto;
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.profile-content {
+    padding: 20px;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    .profile-content {
+        padding: 10px;
+    }
+    
+    .el-descriptions ::v-deep(.el-descriptions__cell) {
+        padding: 6px 6px;
+    }
+}

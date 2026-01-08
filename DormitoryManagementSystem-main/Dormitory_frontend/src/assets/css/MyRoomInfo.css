@@ -1,0 +1,55 @@
+.rightSpan {
+    display: inline-block;
+    width: 80px;
+}
+
+/* 宿舍概览卡片样式 */
+.overview-content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.stats-container {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px 0;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+.stats-container .el-statistic {
+    text-align: center;
+    padding: 10px;
+    flex: 1;
+}
+
+.beds-grid {
+    display: flex;
+    justify-content: center;
+}
+
+.bed-label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    .stats-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .beds-grid {
+        display: block;
+    }
+}
